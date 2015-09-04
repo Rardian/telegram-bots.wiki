@@ -1,5 +1,13 @@
 /sammeln
 Der Charakter verlässt die Burg, um im Umland Ressourcen zu sammeln.
+Ressourcen: Holz Steine Schafe Korn Erz
 
 /produzieren
 Der Charakter verarbeitet die Ressourcen aus dem Umland zu für den Bau verwertbaren Materialien.
+Baumaterialien: Bohlen, Quader, Wolle, Mehl, Stahl
+
+/patroullieren
+Der Charakter geht im Umland auf Streife und schützt die Arbeiter so vor Gefahren oder kann sie rechtzeitig davor warnen.
+
+/wache
+Der Charakter besetzt die Burgmauer und hält Ausschau nach Gefahren. Bei einem Angriff auf die Burg gehört er zur ersten Verteidigungslinie.
