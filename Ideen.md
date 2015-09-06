@@ -1,3 +1,5 @@
+# Befehle
+
 /sammeln
 Der Charakter verlässt die Burg, um im Umland Ressourcen zu sammeln.
 Ressourcen: Holz Steine Schafe Korn Erz
@@ -11,3 +13,10 @@ Der Charakter geht im Umland auf Streife und schützt die Arbeiter so vor Gefahr
 
 /wache
 Der Charakter besetzt die Burgmauer und hält Ausschau nach Gefahren. Bei einem Angriff auf die Burg gehört er zur ersten Verteidigungslinie.
+
+# Konzept
+Ressourcen sammeln/abbauen (Holz, Stein, Nahrung)
+/prod -> Was möchtest du produzieren? Verwende /holz /stein /nahrung
+-> füllt das Lager
+
+Burgbewohner verbrauchen Nahrung
