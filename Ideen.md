@@ -20,3 +20,6 @@ Ressourcen sammeln/abbauen (Holz, Stein, Nahrung)
 -> füllt das Lager
 
 Burgbewohner verbrauchen Nahrung
+
+## Sims
+Burg simifizierbar? Nicht mit interaktiven KI-gesteuerten Sims, sondern mit anderen Spielern
