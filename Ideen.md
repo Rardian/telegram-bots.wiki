@@ -23,3 +23,8 @@ Burgbewohner verbrauchen Nahrung
 
 ## Sims
 Burg simifizierbar? Nicht mit interaktiven KI-gesteuerten Sims, sondern mit anderen Spielern
+
+## Zwergenfestung
+* Spieler dringen in die unbekannten Tiefen (oder fernen Weiten) vor.
+* Treffen auf Gebiete, die eine Challenge (Kampf, Rätsel, Probe) abverlangen.
+* Gebiete bringen Belohnung (z.B. Boost auf Produktion, neue Baupläne, ...)
