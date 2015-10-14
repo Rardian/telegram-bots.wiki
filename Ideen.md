@@ -24,8 +24,8 @@ Der Charakter besetzt die Burgmauer und hält Ausschau nach Gefahren. Bei einem 
 ### Kommando
 /prod <holz|stein|eisen>
 ### Beispiel
-`/char`
-`-> WOODCUTTING (Level=3, XP=5)`
+`/char
+-> WOODCUTTING (Level=3, XP=5)`
 `/burg`
 `-> WOOD`
 `--> Aktuell: 0 (Fundstätten: 2, Effizienz: 2)`
