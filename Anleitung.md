@@ -8,7 +8,7 @@
 
 ## Kommando
 
-/prod <holz|stein|eisen>
+/prod \<holz|stein|eisen\>
 
 ## Beispiel
 
