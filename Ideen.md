@@ -24,17 +24,17 @@ Der Charakter besetzt die Burgmauer und hält Ausschau nach Gefahren. Bei einem 
 ### Kommando
 /prod <holz|stein|eisen>
 ### Beispiel
-/char
--> WOODCUTTING (Level=3, XP=5)
-/burg
--> WOOD
---> Aktuell: 0 (Fundstätten: 2, Effizienz: 2)
---> Kapazität: 5 (max. Kapazität: 15)
-/prod holz
--> Der Bewohner wird der Teil der Holzfäller-Mannschaft.
--> Er könnte je Tick bis zu 3 Einheiten Holz produzieren.
--> Die Effizienz lässt jedoch nur 2 Einheiten zu.
--> Der Bewohner produziert automatisch 3x Holz und füllt damit das Lager vollständig, das dringend ausgebaut werden sollte.
+`/char`
+`-> WOODCUTTING (Level=3, XP=5)`
+`/burg`
+`-> WOOD`
+`--> Aktuell: 0 (Fundstätten: 2, Effizienz: 2)`
+`--> Kapazität: 5 (max. Kapazität: 15)`
+`/prod holz`
+`-> Der Bewohner wird der Teil der Holzfäller-Mannschaft.`
+`-> Er könnte je Tick bis zu 3 Einheiten Holz produzieren.`
+`-> Die Effizienz lässt jedoch nur 2 Einheiten zu.`
+`-> Der Bewohner produziert automatisch 3x Holz und füllt damit das Lager vollständig, das dringend ausgebaut werden sollte.`
 
 
 Burgbewohner verbrauchen Nahrung
